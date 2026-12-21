@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="portfolio">
       <header className="header">
-        <h2 className="logo" src="breno.jpeg"></h2>
+        <img className="logo" src="breno.jpeg"></img>
 
         <nav>
           <a href="#sobre">Sobre</a>
