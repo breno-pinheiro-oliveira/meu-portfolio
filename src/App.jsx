@@ -21,7 +21,7 @@ function App() {
           <h1>
             Breno Pinheiro
             <br />
-            <span>de Oliveira.</span>
+            de Oliveira.
           </h1>
 
           <h2>Estudante de Ciência de Dados e IA</h2>
