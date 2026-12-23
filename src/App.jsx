@@ -21,10 +21,10 @@ function App() {
           <h1>
             Breno Pinheiro
             <br />
-            de Oliveira.
+            de Oliveira
           </h1>
 
-          <h2>Estudante de Ciência de Dados e IA</h2>
+          <h2>Estudante de Ciência de Dados e Inteligência Artificial</h2>
 
           <p className="description">
             Estou desenvolvendo minhas habilidades em programação,
